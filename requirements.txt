@@ -1,0 +1,16 @@
+# Kurigram is a modern, actively maintained drop-in fork of Pyrogram
+# (uses the exact same `from pyrogram import ...` namespace and supports Python 3.10-3.15).
+kurigram>=2.2.0
+
+# Fast AES-IGE MTProto crypto extension (tgcrypto on <=3.11, drop-in tgcrypto-c wheel on 3.12+)
+tgcrypto>=1.2.5; python_version < "3.12"
+tgcrypto-c>=1.2.5; python_version >= "3.12"
+
+# Media extraction & async SQLite & config
+yt-dlp>=2025.1.15
+aiosqlite>=0.20.0
+python-dotenv>=1.0.1
+
+# Thumbnail embedding in MP3 and SOCKS proxy support
+mutagen>=1.47.0
+pysocks>=1.7.1
